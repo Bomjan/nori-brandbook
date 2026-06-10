@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand Collaterals — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+  <style>
+    .coll-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--r-xl);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .coll-canvas {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 2.5rem;
+      background: hsl(150,15%,93%);
+      border-radius: var(--r-lg);
+      background-image:
+        linear-gradient(45deg, hsl(150,12%,89%) 25%, transparent 25%),
+        linear-gradient(-45deg, hsl(150,12%,89%) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, hsl(150,12%,89%) 75%),
+        linear-gradient(-45deg, transparent 75%, hsl(150,12%,89%) 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+    .coll-meta { font-size: 0.85rem; color: var(--muted); line-height: 1.7; max-width: 640px; }
+    .coll-meta code.tok { white-space: nowrap; }
+
+    /* ── Business Card ── */
+    .bcard { width: 336px; height: 192px; border-radius: 12px; padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 12px 32px rgba(0,0,0,0.12); flex-shrink: 0; }
+    .bcard.light { background: var(--surface); color: var(--text); }
+    .bcard.forest { background: var(--forest); color: #fff; }
+    .bcard .bc-logo { font-family: 'Outfit', sans-serif; font-weight: 400; font-size: 1.3rem; letter-spacing: -0.05em; display: flex; align-items: center; }
+    .bcard .bc-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1rem; margin-bottom: 0.15rem; }
+    .bcard .bc-role { font-family: 'Roboto Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; margin-bottom: 0.75rem; }
+    .bcard .bc-contact { font-size: 0.7rem; line-height: 1.6; opacity: 0.75; }
+
+    /* ── Email signature ── */
+    .esig { width: 420px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 1.5rem; font-family: 'Inter', sans-serif; flex-shrink: 0; }
+    .esig-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 1rem; color: var(--text); }
+    .esig-role { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.75rem; }
+    .esig-divider { height: 2px; width: 36px; background: var(--forest); margin-bottom: 0.75rem; }
+    .esig-contact { font-size: 0.75rem; color: var(--muted); line-height: 1.8; }
+    .esig-contact a { color: var(--forest); text-decoration: none; }
+    .esig-logo { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.04em; color: var(--forest); display: flex; align-items: center; margin-top: 0.75rem; }
+
+    /* ── Social templates ── */
+    .social-square { width: 280px; height: 280px; border-radius: 12px; overflow: hidden; position: relative; flex-shrink: 0; box-shadow: 0 12px 32px rgba(0,0,0,0.12); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+    .social-story { width: 158px; height: 280px; border-radius: 12px; overflow: hidden; position: relative; flex-shrink: 0; box-shadow: 0 12px 32px rgba(0,0,0,0.12); display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; padding: 1.25rem; }
+    .social-bg-forest { background: var(--forest); color: #fff; }
+    .social-bg-photo { background: linear-gradient(160deg, hsl(140,30%,55%), hsl(140,42%,20%)); color: #fff; }
+    .social-eyebrow { font-family: 'Roboto Mono', monospace; font-size: 0.6rem; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0.7; margin-bottom: 0.75rem; }
+    .social-headline { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 0.5rem; }
+    .social-sub { font-family: Georgia, serif; font-style: italic; font-size: 0.85rem; opacity: 0.75; }
+    .social-tag { position: absolute; bottom: 1rem; left: 1rem; right: 1rem; display: flex; justify-content: space-between; align-items: center; font-family: 'Roboto Mono', monospace; font-size: 0.55rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.6; }
+
+    /* ── Plant tag / label ── */
+    .plant-tag { width: 200px; background: var(--bg); border: 1px solid var(--border); border-radius: var(--r-md); padding: 1.25rem; flex-shrink: 0; box-shadow: 0 8px 20px rgba(0,0,0,0.08); position: relative; }
+    .plant-tag::before { content:''; position:absolute; top:-6px; left:50%; transform:translateX(-50%); width:12px; height:12px; border-radius:50%; background:var(--surface); border:1px solid var(--border); }
+    .plant-tag .pt-logo { display: flex; align-items: center; justify-content: center; margin-bottom: 0.75rem; }
+    .plant-tag .pt-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 0.9rem; color: var(--text); text-align: center; margin-bottom: 0.15rem; }
+    .plant-tag .pt-latin { font-family: Georgia, serif; font-style: italic; font-size: 0.72rem; color: var(--muted); text-align: center; margin-bottom: 0.75rem; }
+    .plant-tag .pt-row { display: flex; justify-content: space-between; font-size: 0.65rem; color: var(--muted); padding: 0.35rem 0; border-top: 1px solid var(--border); }
+    .plant-tag .pt-row span:last-child { color: var(--forest); font-weight: 600; }
+
+    /* ── Presentation slide ── */
+    .slide { width: 480px; aspect-ratio: 16/9; border-radius: 8px; overflow: hidden; box-shadow: 0 12px 32px rgba(0,0,0,0.12); display: flex; flex-direction: column; justify-content: center; padding: 2.5rem; flex-shrink: 0; }
+    .slide.cover { background: var(--forest); color: #fff; }
+    .slide.content { background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+    .slide-eyebrow { font-family: 'Roboto Mono', monospace; font-size: 0.55rem; letter-spacing: 0.25em; text-transform: uppercase; opacity: 0.6; margin-bottom: 1rem; }
+    .slide-title { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 0.5rem; }
+    .slide-sub { font-family: Georgia, serif; font-style: italic; font-size: 0.9rem; opacity: 0.7; }
+    .slide-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+    .slide-bullets li { font-size: 0.85rem; padding-left: 1.25rem; position: relative; color: var(--muted); }
+    .slide-bullets li::before { content: '—'; position: absolute; left: 0; color: var(--forest); }
+
+    /* ── App icon / favicon ── */
+    .icon-row { display: flex; gap: 1.5rem; align-items: flex-end; flex-wrap: wrap; justify-content: center; }
+    .icon-tile { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
+    .icon-box { background: var(--forest); border-radius: 22%; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 20px rgba(0,0,0,0.1); }
+    .icon-box img { width: 60%; height: 60%; filter: brightness(0) invert(1); }
+    .icon-label { font-family: 'Roboto Mono', monospace; font-size: 0.6rem; color: var(--muted); text-align: center; }
+
+    /* ── Letterhead ── */
+    .letterhead { width: 420px; aspect-ratio: 210/297; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 12px 32px rgba(0,0,0,0.1); padding: 2rem; flex-shrink: 0; display: flex; flex-direction: column; }
+    .letterhead-header { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--forest); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+    .letterhead-logo { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.1rem; letter-spacing: -0.04em; color: var(--forest); display: flex; align-items: center; }
+    .letterhead-meta { font-family: 'Roboto Mono', monospace; font-size: 0.55rem; color: var(--muted); text-align: right; line-height: 1.6; }
+    .letterhead-body { flex: 1; display: flex; flex-direction: column; gap: 0.6rem; }
+    .letterhead-line { height: 6px; background: var(--border); border-radius: 3px; }
+    .letterhead-footer { font-family: 'Roboto Mono', monospace; font-size: 0.5rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; text-align: center; border-top: 1px solid var(--border); padding-top: 0.75rem; opacity: 0.6; }
+
+    /* ── Packaging ── */
+    .pkg-box { width: 220px; height: 220px; background: hsl(35,25%,88%); border-radius: 6px; position: relative; flex-shrink: 0; box-shadow: 0 12px 32px rgba(0,0,0,0.12); display: flex; align-items: center; justify-content: center; }
+    .pkg-box::before, .pkg-box::after { content:''; position:absolute; background: hsla(35,25%,75%,0.6); }
+    .pkg-box::before { top:0; bottom:0; left:50%; width:1px; }
+    .pkg-box::after { left:0; right:0; top:50%; height:1px; }
+    .pkg-sticker { width: 96px; height: 96px; border-radius: 50%; background: var(--forest); display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,0.15); z-index: 1; }
+    .pkg-sticker .pkg-logo { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.85rem; letter-spacing: -0.04em; display: flex; align-items: center; margin-bottom: 0.2rem; }
+    .pkg-sticker .pkg-tagline { font-family: 'Roboto Mono', monospace; font-size: 0.4rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.7; }
+
+    .pkg-tape { width: 220px; height: 48px; background: repeating-linear-gradient(135deg, var(--forest), var(--forest) 10px, hsl(140,42%,28%) 10px, hsl(140,42%,28%) 20px); border-radius: 4px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+    .pkg-tape span { background: rgba(255,255,255,0.95); padding: 0.3rem 1rem; border-radius: 3px; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 0.8rem; letter-spacing: -0.03em; color: var(--forest); display: flex; align-items: center; }
+
+    .pkg-card { width: 180px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-md); padding: 1.5rem; flex-shrink: 0; box-shadow: 0 8px 20px rgba(0,0,0,0.08); text-align: center; }
+    .pkg-card .pkg-logo { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1rem; letter-spacing: -0.04em; color: var(--forest); display: flex; align-items: center; justify-content: center; margin-bottom: 0.75rem; }
+    .pkg-card p { font-family: Georgia, serif; font-style: italic; font-size: 0.78rem; color: var(--muted); line-height: 1.6; }
+  </style>
+</head>
+<body data-page="collaterals">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">10 — Brand Collaterals</p>
+        <h2 class="section-title">Where the brand<br/><em class="accent">meets the world.</em></h2>
+        <p class="section-body">
+          Real applications of the system — business cards, signatures, social templates, plant tags, and presentation slides. Every mockup below is built only from the tokens, fonts, and logo defined in this brandbook, so anything new should look like it belongs next to these.
+        </p>
+
+        <!-- BUSINESS CARDS -->
+        <span class="mono-label">Business Card — 3.5&quot; × 2&quot;</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="bcard light">
+              <p class="bc-logo">N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri</p>
+              <div>
+                <p class="bc-name">Tashi Wangmo</p>
+                <p class="bc-role">Curator &amp; Founder</p>
+                <p class="bc-contact">tashi@noribotanical.com<br/>noribotanical.com &nbsp;·&nbsp; Thimphu, Bhutan</p>
+              </div>
+            </div>
+            <div class="bcard forest">
+              <p class="bc-logo">N<img src="../assets/logo.png" alt="o" style="height:0.85em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);" />ri</p>
+              <div>
+                <p class="bc-name">Tashi Wangmo</p>
+                <p class="bc-role">Curator &amp; Founder</p>
+                <p class="bc-contact">tashi@noribotanical.com<br/>noribotanical.com &nbsp;·&nbsp; Thimphu, Bhutan</p>
+              </div>
+            </div>
+          </div>
+          <p class="coll-meta">Light variant for everyday print; forest variant for premium/gift packaging inserts. Name in Outfit 700, role in Roboto Mono 0.6rem uppercase tracked, contact details at 70–75% opacity. Corner radius <code class="tok">12px</code>.</p>
+        </div>
+
+        <!-- EMAIL SIGNATURE -->
+        <span class="mono-label">Email Signature</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="esig">
+              <p class="esig-name">Tashi Wangmo</p>
+              <p class="esig-role">Curator &amp; Founder, NOri Botanical</p>
+              <div class="esig-divider"></div>
+              <div class="esig-contact">
+                <a href="#">tashi@noribotanical.com</a><br/>
+                +975 17 123 456 &nbsp;·&nbsp; Thimphu, Bhutan<br/>
+                <a href="#">noribotanical.com</a>
+              </div>
+              <p class="esig-logo">N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri</p>
+            </div>
+          </div>
+          <p class="coll-meta">A 2px forest divider separates identity from contact info. Logo wordmark sits at the bottom in deep forest, smaller than the name — supportive, not dominant. Links use <code class="tok">--primary-color</code>.</p>
+        </div>
+
+        <!-- SOCIAL TEMPLATES -->
+        <span class="mono-label">Social Media Templates</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="social-square social-bg-forest">
+              <p class="social-eyebrow">New Arrival</p>
+              <p class="social-headline">Meconopsis<br/>grandis</p>
+              <p class="social-sub">found, not farmed.</p>
+              <div class="social-tag">
+                <span style="display:inline-flex;align-items:center;">N<img src="../assets/logo.png" alt="o" style="height:1em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);" />ri</span>
+                <span>@noribotanical</span>
+              </div>
+            </div>
+            <div class="social-square social-bg-photo">
+              <p class="social-eyebrow">Vol. 02 — Field Notes</p>
+              <p class="social-headline">Cultivating a greener future.</p>
+              <div class="social-tag">
+                <span style="display:inline-flex;align-items:center;">N<img src="../assets/logo.png" alt="o" style="height:1em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);" />ri</span>
+                <span>noribotanical.com</span>
+              </div>
+            </div>
+            <div class="social-story social-bg-forest">
+              <p class="social-headline" style="font-size:1.15rem;">Connecting<br/>you with<br/>nature.</p>
+              <p class="social-eyebrow" style="margin-top:0.5rem;">Swipe Up</p>
+            </div>
+          </div>
+          <p class="coll-meta">1:1 feed posts and 9:16 stories share the same forest background, eyebrow/headline/handle structure. Headlines in Outfit 800, eyebrows in Roboto Mono uppercase tracked. Photo-backed posts use a forest gradient overlay for text contrast — never place text on raw photos.</p>
+        </div>
+
+        <!-- PLANT TAG -->
+        <span class="mono-label">Plant Care Tag / Product Label</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="plant-tag">
+              <div class="pt-logo">
+                <span style="font-family:'Outfit',sans-serif;font-weight:800;font-size:1.1rem;letter-spacing:-0.04em;color:var(--forest);display:flex;align-items:center;">N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri</span>
+              </div>
+              <p class="pt-name">Meconopsis grandis</p>
+              <p class="pt-latin">Himalayan Blue Poppy</p>
+              <div class="pt-row"><span>Light</span><span>Bright, indirect</span></div>
+              <div class="pt-row"><span>Water</span><span>Weekly</span></div>
+              <div class="pt-row"><span>Difficulty</span><span>Easy</span></div>
+              <div class="pt-row"><span>Origin</span><span>Bhutan</span></div>
+            </div>
+          </div>
+          <p class="coll-meta">Hangtag for live plant deliveries — punch hole at top center. Logo wordmark in forest, species name in Outfit 700, Latin name in Georgia italic. Care facts as a label-style key/value list with values in forest weight 600.</p>
+        </div>
+
+        <!-- PRESENTATION SLIDES -->
+        <span class="mono-label">Presentation Slides — 16:9</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="slide cover">
+              <p class="slide-eyebrow">NOri Botanical &nbsp;·&nbsp; 2026</p>
+              <p class="slide-title">Cultivating a greener,<br/><em style="font-family:Georgia,serif;font-weight:400;font-style:italic;">smarter</em> future.</p>
+              <p class="slide-sub">"Connecting you with nature."</p>
+            </div>
+            <div class="slide content">
+              <p class="slide-eyebrow" style="color:var(--forest);">Vol. 01 — Curator's Notes</p>
+              <p class="slide-title" style="color:var(--text);font-size:1.4rem;">Why provenance matters</p>
+              <ul class="slide-bullets">
+                <li>Every specimen is found, not farmed</li>
+                <li>Sourced ethically from Bhutan's biodiversity</li>
+                <li>Care details verified by domain experts</li>
+              </ul>
+            </div>
+          </div>
+          <p class="coll-meta">Cover slides use the forest cover treatment from the brandbook itself. Content slides stay on <code class="tok">--surface-color</code> with a forest section label and the dash-bullet list style from Logo System "Do/Don't" cards.</p>
+        </div>
+
+        <!-- APP ICON / FAVICON -->
+        <span class="mono-label">App Icon &amp; Favicon</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="icon-row">
+              <div class="icon-tile"><div class="icon-box" style="width:96px;height:96px;"><img src="../assets/logo.png" alt="" /></div><span class="icon-label">512px<br/>App Icon</span></div>
+              <div class="icon-tile"><div class="icon-box" style="width:64px;height:64px;"><img src="../assets/logo.png" alt="" /></div><span class="icon-label">192px<br/>Android</span></div>
+              <div class="icon-tile"><div class="icon-box" style="width:48px;height:48px;"><img src="../assets/logo.png" alt="" /></div><span class="icon-label">96px<br/>Favicon</span></div>
+              <div class="icon-tile"><div class="icon-box" style="width:32px;height:32px;border-radius:8px;"><img src="../assets/logo.png" alt="" /></div><span class="icon-label">32px<br/>Browser Tab</span></div>
+              <div class="icon-tile"><div class="icon-box" style="width:96px;height:96px;border-radius:50%;"><img src="../assets/logo.png" alt="" /></div><span class="icon-label">Avatar /<br/>Social PFP</span></div>
+            </div>
+          </div>
+          <p class="coll-meta">App icons sit on a solid <code class="tok" data-copy="hsl(140, 42%, 24%)">--primary-color</code> field with the mark inverted to white at ~60% of the tile, 22% corner radius (iOS-style superellipse approximation). Social avatars use the same tile, fully rounded.</p>
+        </div>
+
+        <!-- LETTERHEAD -->
+        <span class="mono-label">Letterhead — A4</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="letterhead">
+              <div class="letterhead-header">
+                <span class="letterhead-logo">N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri Botanical</span>
+                <span class="letterhead-meta">noribotanical.com<br/>noribotanical@gmail.com<br/>Thimphu, Bhutan</span>
+              </div>
+              <div class="letterhead-body">
+                <div class="letterhead-line" style="width:40%;"></div>
+                <div class="letterhead-line" style="width:90%;margin-top:0.75rem;"></div>
+                <div class="letterhead-line" style="width:85%;"></div>
+                <div class="letterhead-line" style="width:92%;"></div>
+                <div class="letterhead-line" style="width:60%;"></div>
+              </div>
+              <p class="letterhead-footer">Connecting you with nature</p>
+            </div>
+          </div>
+          <p class="coll-meta">A4 portrait with a 2px forest rule under the header. Wordmark top-left, contact block top-right in mono. Footer carries the slogan, centered, low-opacity mono uppercase.</p>
+        </div>
+
+        <!-- PACKAGING -->
+        <span class="mono-label">Packaging &amp; Shipping</span>
+        <div class="coll-frame">
+          <div class="coll-canvas">
+            <div class="pkg-box">
+              <div class="pkg-sticker">
+                <p class="pkg-logo">N<img src="../assets/logo.png" alt="o" style="height:0.85em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);" />ri</p>
+                <p class="pkg-tagline">Handle with care</p>
+              </div>
+            </div>
+            <div class="pkg-tape">
+              <span>N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri Botanical</span>
+            </div>
+            <div class="pkg-card">
+              <p class="pkg-logo">N<img src="../assets/logo.png" alt="o" class="forest-on-light" style="height:0.85em;width:auto;margin:0 0.05em;" />ri</p>
+              <p>"Thank you for bringing a piece of Bhutan into your home."</p>
+            </div>
+          </div>
+          <p class="coll-meta">Kraft-toned shipping boxes carry a circular forest sticker as the primary mark — the wordmark stays inverted white on the sticker only. Branded tape repeats the wordmark on a forest diagonal-stripe pattern. A small thank-you card in Georgia italic ships inside every order.</p>
+        </div>
+
+        <!-- DO / DON'T -->
+        <span class="mono-label">Collateral Do's &amp; Don'ts</span>
+        <div class="rule-grid" style="margin-top:1.5rem;">
+          <div class="rule-card do">
+            <p class="rule-header">Do</p>
+            <ul class="rule-list">
+              <li>Keep the forest business card variant for premium/gift contexts only — light variant is the default</li>
+              <li>Maintain clear space around the wordmark equal to the height of the "N" on every collateral</li>
+              <li>Use Georgia italic only for slogans, taglines, and Latin plant names — never for body copy</li>
+              <li>Keep care-tag data points in Roboto Mono for scannability</li>
+              <li>Use the circular sticker mark (not the full wordmark) when space is under 40px</li>
+            </ul>
+          </div>
+          <div class="rule-card dont">
+            <p class="rule-header">Don't</p>
+            <ul class="rule-list">
+              <li>Don't place the forest wordmark on photographic backgrounds — use the white/inverted variant instead</li>
+              <li>Don't stretch or skew the business card, tags, or icons to fit a layout</li>
+              <li>Don't introduce a second accent color into collaterals — gold and forest only</li>
+              <li>Don't set the slogan in anything but Georgia italic — it's the brand's signature voice</li>
+              <li>Don't use drop shadows on the logo mark itself outside of the dark-mode glow treatment</li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+/* ════════════════════════════════════════════════════════
+   NOri Botanical — Design Tokens (CSS Custom Properties)
+   Drop this file into any project and apply the brand
+   instantly. Pair with assets/logo.png for the mark.
+═══════════════════════════════════════════════════════════ */
+
+:root {
+  /* Brand colors */
+  --primary-color:   hsl(140, 42%, 24%); /* #235c34 — Deep Forest */
+  --primary-light:   hsl(140, 26%, 94%); /* #eaf2ec — Forest Wash */
+  --primary-glow:    hsla(140, 42%, 24%, 0.18);
+  --secondary-color: hsl(35, 30%, 55%);  /* #b09060 — Muted Gold */
+  --secondary-light: hsl(35, 30%, 93%);
+
+  /* Surfaces & text (light mode) */
+  --bg-color:      hsl(150, 15%, 97%);   /* #f4f7f5 — Botanical White */
+  --surface-color: hsl(0, 0%, 100%);     /* #ffffff — Pure White */
+  --text-main:     hsl(150, 20%, 10%);   /* #162018 — Deep Bark */
+  --text-muted:    hsl(150, 10%, 40%);   /* #5e6b61 — Muted Slate */
+  --border-color:  hsla(140, 42%, 24%, 0.08);
+  --accent-color:  hsl(140, 30%, 62%);
+
+  /* Radius scale */
+  --radius-sm: 0.25rem;  /* buttons */
+  --radius-md: 0.5rem;   /* inputs */
+  --radius-lg: 1rem;     /* cards */
+  --radius-xl: 1.5rem;   /* panels */
+  --radius-pill: 99px;   /* badges/pills */
+
+  /* Shadow scale */
+  --shadow-sm: 0 2px 8px hsla(150, 20%, 10%, 0.05);
+  --shadow-md: 0 8px 24px hsla(150, 20%, 10%, 0.08);
+  --shadow-lg: 0 24px 56px hsla(150, 20%, 10%, 0.12);
+
+  /* Spacing scale (base 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+
+  /* Motion */
+  --ease-default: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-sheet:   cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 300ms;
+  --duration-normal: 500ms;
+  --duration-slow: 800ms;
+  --duration-sheet: 380ms;
+  --duration-card-image: 700ms;
+
+  /* Fonts */
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'Roboto Mono', monospace;
+  --font-editorial: Georgia, serif;
+}
+
+[data-theme="dark"] {
+  --bg-color:      hsl(150, 15%, 4%);    /* #09100a — Midnight Conservatory */
+  --surface-color: hsl(150, 12%, 8%);
+  --text-main:     hsl(150, 15%, 92%);
+  --text-muted:    hsl(150, 10%, 65%);
+  --border-color:  rgba(255, 255, 255, 0.08);
+
+  --primary-color: hsl(140, 30%, 62%);   /* logo sage */
+  --primary-light: hsl(140, 26%, 12%);
+  --secondary-color: hsl(35, 40%, 65%);
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spacing & Grid — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+</head>
+<body data-page="spacing">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">08 — Spacing & Grid</p>
+        <h2 class="section-title">Structure<br/><em class="accent">beneath the surface.</em></h2>
+
+        <span class="mono-label">Spacing Scale (base 4px)</span>
+        <div class="card">
+          <div class="spacing-row">
+            <div class="spacing-block"><div class="spacing-vis" style="width:4px;height:4px;"></div><p class="spacing-label" data-copy="4px">4px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:8px;height:8px;"></div><p class="spacing-label" data-copy="8px">8px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:12px;height:12px;"></div><p class="spacing-label" data-copy="12px">12px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:16px;height:16px;"></div><p class="spacing-label" data-copy="16px">16px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:24px;height:24px;"></div><p class="spacing-label" data-copy="24px">24px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:32px;height:32px;"></div><p class="spacing-label" data-copy="32px">32px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:48px;height:48px;"></div><p class="spacing-label" data-copy="48px">48px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:64px;height:64px;"></div><p class="spacing-label" data-copy="64px">64px</p></div>
+            <div class="spacing-block"><div class="spacing-vis" style="width:96px;height:96px;"></div><p class="spacing-label" data-copy="96px">96px</p></div>
+          </div>
+        </div>
+
+        <span class="mono-label">Border Radius Scale</span>
+        <div class="card">
+          <div style="display:flex;gap:2.5rem;flex-wrap:wrap;align-items:flex-end;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+              <div style="width:64px;height:64px;background:var(--forest-wash);border:1px solid var(--forest);opacity:0.7;border-radius:0.25rem;"></div>
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);text-align:center;" data-copy="0.25rem">sm · 0.25rem<br/>buttons</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+              <div style="width:64px;height:64px;background:var(--forest-wash);border:1px solid var(--forest);opacity:0.7;border-radius:0.5rem;"></div>
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);text-align:center;" data-copy="0.5rem">md · 0.5rem<br/>inputs</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+              <div style="width:64px;height:64px;background:var(--forest-wash);border:1px solid var(--forest);opacity:0.7;border-radius:1rem;"></div>
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);text-align:center;" data-copy="1rem">lg · 1rem<br/>cards</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+              <div style="width:64px;height:64px;background:var(--forest-wash);border:1px solid var(--forest);opacity:0.7;border-radius:1.5rem;"></div>
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);text-align:center;" data-copy="1.5rem">xl · 1.5rem<br/>panels</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:0.75rem;">
+              <div style="width:64px;height:64px;background:var(--forest-wash);border:1px solid var(--forest);opacity:0.7;border-radius:99px;"></div>
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);text-align:center;" data-copy="99px">pill · 99px<br/>badges</span>
+            </div>
+          </div>
+        </div>
+
+        <span class="mono-label">12-Column Grid — 1200px max-width</span>
+        <div class="card">
+          <div class="grid-demo" style="margin-top:0;">
+            <div class="grid-col"></div><div class="grid-col"></div><div class="grid-col"></div>
+            <div class="grid-col"></div><div class="grid-col"></div><div class="grid-col"></div>
+            <div class="grid-col"></div><div class="grid-col"></div><div class="grid-col"></div>
+            <div class="grid-col"></div><div class="grid-col"></div><div class="grid-col"></div>
+          </div>
+          <div class="grid-demo">
+            <div class="grid-span-3" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">3</span></div>
+            <div class="grid-span-3" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">3</span></div>
+            <div class="grid-span-3" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">3</span></div>
+            <div class="grid-span-3" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">3</span></div>
+          </div>
+          <div class="grid-demo">
+            <div class="grid-span-8" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">8 — content</span></div>
+            <div class="grid-span-4" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">4 — sidebar</span></div>
+          </div>
+          <div class="grid-demo">
+            <div class="grid-span-12" style="height:32px;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:var(--forest);">12 — full-width hero</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

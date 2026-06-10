@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Tokens — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+  <style>
+    pre.token-file {
+      background: var(--text);
+      color: hsl(140, 30%, 85%);
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.72rem;
+      line-height: 1.7;
+      padding: 1.75rem;
+      border-radius: var(--r-lg);
+      overflow-x: auto;
+      max-height: 420px;
+    }
+  </style>
+</head>
+<body data-page="tokens">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">09 — Design Tokens</p>
+        <h2 class="section-title">Take it<br/><em class="accent">with you.</em></h2>
+        <p class="section-body">
+          Every value in this brandbook is encoded as a portable token. Download the files below and drop them into any new project — or copy individual values straight from the code blocks.
+        </p>
+
+        <div class="download-row">
+          <a class="download-btn" href="../tokens/tokens.css" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download tokens.css
+          </a>
+          <a class="download-btn" href="../tokens/tokens.json" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download tokens.json
+          </a>
+          <a class="download-btn" href="../assets/logo.png" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download logo.png
+          </a>
+          <a class="download-btn" href="../assets/nori-brand-assets.zip" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download full asset bundle (.zip)
+          </a>
+        </div>
+
+        <span class="mono-label">Logo variants</span>
+        <div class="download-row">
+          <a class="download-btn" href="../assets/logo-white.png" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            White (logo-white.png)
+          </a>
+          <a class="download-btn" href="../assets/logo-forest.png" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Forest (logo-forest.png)
+          </a>
+          <a class="download-btn" href="../assets/logo-mono.png" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Mono (logo-mono.png)
+          </a>
+          <a class="download-btn" href="../assets/logo.svg" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            SVG (logo.svg)
+          </a>
+          <a class="download-btn" href="../assets/favicon.ico" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Favicon (.ico)
+          </a>
+          <a class="download-btn" href="../assets/icon-512.png" download>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            App icon 512px (icon-512.png)
+          </a>
+        </div>
+
+        <span class="mono-label">tokens.css — CSS custom properties</span>
+        <pre class="token-file" id="tokens-css-preview">Loading…</pre>
+
+        <span class="mono-label">tokens.json — structured token reference</span>
+        <pre class="token-file" id="tokens-json-preview">Loading…</pre>
+
+        <div style="margin-top:3.5rem;padding:2.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);">
+          <p class="section-label" style="margin-bottom:1.25rem;">Using tokens in a new project</p>
+          <ol style="font-size:0.9rem;color:var(--muted);line-height:1.9;padding-left:1.25rem;">
+            <li>Copy <code class="tok">tokens/tokens.css</code> into your project's stylesheet folder and <code class="tok">@import</code> or <code class="tok">&lt;link&gt;</code> it before your own styles.</li>
+            <li>Copy <code class="tok">assets/logo.png</code> into your static assets, and reuse the <code class="tok">.nori-o</code> mask pattern from <code class="tok">assets/css/brand.css</code> for the wordmark "o".</li>
+            <li>Use <code class="tok">tokens/tokens.json</code> for design tooling (Figma plugins, Style Dictionary, theme generators) that consume JSON tokens.</li>
+            <li>Add <code class="tok">data-theme="dark"</code> to <code class="tok">&lt;html&gt;</code> or <code class="tok">&lt;body&gt;</code> to switch to the dark palette defined in tokens.css.</li>
+          </ol>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+<script>
+  fetch('../tokens/tokens.css').then(r => r.text()).then(t => {
+    document.getElementById('tokens-css-preview').textContent = t;
+  }).catch(() => {
+    document.getElementById('tokens-css-preview').textContent = 'Open tokens/tokens.css directly (preview requires a local server due to browser file:// restrictions).';
+  });
+  fetch('../tokens/tokens.json').then(r => r.text()).then(t => {
+    document.getElementById('tokens-json-preview').textContent = t;
+  }).catch(() => {
+    document.getElementById('tokens-json-preview').textContent = 'Open tokens/tokens.json directly (preview requires a local server due to browser file:// restrictions).';
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Patterns — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+</head>
+<body data-page="ui-patterns">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">06 — UI Patterns</p>
+        <h2 class="section-title">Buttons, cards,<br/><em class="accent">patterns.</em></h2>
+        <p class="section-body">Every component below is live — hover and click to see real states.</p>
+
+        <!-- BUTTONS -->
+        <span class="mono-label">Buttons</span>
+        <div class="card">
+          <div class="pattern-row">
+            <button class="ui-btn ui-btn-primary">Enter Archive</button>
+            <button class="ui-btn ui-btn-outline">View Details</button>
+            <button style="display:inline-flex;align-items:center;gap:0.3rem;padding:0 0.9rem;height:32px;border-radius:99px;background:var(--text);color:var(--bg);border:none;font-weight:700;font-size:0.75rem;cursor:pointer;">Add to Cart</button>
+            <button class="ui-btn" style="padding:0.5rem;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--muted);">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+          </div>
+          <div style="margin-top:2rem;display:flex;flex-direction:column;gap:0.875rem;">
+            <p style="font-size:0.82rem;color:var(--muted);"><strong style="color:var(--forest);">Primary (.btn-primary)</strong> — deep forest bg, white text, 0.25rem radius (square). Outfit 600, 0.05em tracking, uppercase. One per view.</p>
+            <p style="font-size:0.82rem;color:var(--muted);"><strong style="color:var(--text);">Outline (.btn-outline)</strong> — glass backdrop (blur 8px), border, text-main. Hover: forest-wash bg + forest border.</p>
+            <p style="font-size:0.82rem;color:var(--muted);"><strong style="color:var(--text);">Add to Cart</strong> — pill (99px), <code class="tok">var(--text-main)</code> bg, bg-color text. 32px height, 0.72rem, weight 700. Turns green on success.</p>
+            <p style="font-size:0.82rem;color:var(--muted);"><strong style="color:var(--text);">Icon (.btn-icon)</strong> — 50% radius, transparent, text-muted. Hover: accent color, subtle bg tint.</p>
+          </div>
+          <div class="snippet">
+            <button class="snippet-copy">Copy</button>
+            <pre><code>&lt;button class="ui-btn ui-btn-primary"&gt;Enter Archive&lt;/button&gt;
+&lt;button class="ui-btn ui-btn-outline"&gt;View Details&lt;/button&gt;
+
+.ui-btn-primary {
+  background: var(--primary-color);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  font: 600 0.8rem 'Outfit', sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  cursor: pointer;
+}
+.ui-btn-outline {
+  background: hsla(0,0%,100%,0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+}
+.ui-btn-outline:hover {
+  background: var(--primary-light);
+  border-color: var(--primary-color);
+}</code></pre>
+          </div>
+        </div>
+
+        <!-- FILTER CHIPS & BADGES -->
+        <span class="mono-label">Filter Chips &amp; Badges</span>
+        <div class="card">
+          <div style="display:flex;flex-direction:column;gap:2.5rem;">
+            <div>
+              <p style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.25rem;">Filter Chips (.filter-chip) — click to toggle</p>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                <span class="ui-chip" data-toggle>Indoor</span>
+                <span class="ui-chip active" data-toggle>Low light ✓</span>
+                <span class="ui-chip" data-toggle>Flowering</span>
+              </div>
+              <p style="font-size:0.78rem;color:var(--muted);margin-top:0.75rem;">6px radius. Transparent bg default, active gains forest border + forest text + surface bg + shadow-sm.</p>
+            </div>
+            <div>
+              <p style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.25rem;">Taxonomy Badge (.badge)</p>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
+                <span style="display:inline-block;padding:0.25rem 0.5rem;border-radius:0.25rem;font-size:0.75rem;font-weight:600;background:var(--forest-wash);color:var(--accent);">Native</span>
+                <span style="display:inline-block;padding:0.25rem 0.5rem;border-radius:0.25rem;font-size:0.75rem;font-weight:600;background:var(--forest-wash);color:var(--accent);">Rare</span>
+                <span style="display:inline-block;padding:0.25rem 0.5rem;border-radius:0.25rem;font-size:0.75rem;font-weight:600;background:var(--forest-wash);color:var(--accent);">Indoor</span>
+              </div>
+              <p style="font-size:0.78rem;color:var(--muted);margin-top:0.75rem;">0.25rem radius (square). Forest-wash bg, accent text. Used for taxonomy labels, not on plant cards.</p>
+            </div>
+            <div>
+              <p style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.25rem;">Card Image Badge (overlay)</p>
+              <div style="display:flex;gap:0.5rem;flex-wrap:wrap;align-items:center;">
+                <span style="background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);color:#111;padding:0.25rem 0.6rem;font-size:0.65rem;font-weight:800;border-radius:99px;text-transform:uppercase;letter-spacing:0.06em;box-shadow:0 2px 8px rgba(0,0,0,0.08);">Rare</span>
+                <span style="background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);color:#111;padding:0.25rem 0.6rem;font-size:0.65rem;font-weight:800;border-radius:99px;text-transform:uppercase;letter-spacing:0.06em;box-shadow:0 2px 8px rgba(0,0,0,0.08);">New</span>
+                <span style="background:rgba(245,158,11,0.92);color:#fff;padding:0.2rem 0.55rem;font-size:0.62rem;font-weight:700;border-radius:99px;">Only 2 left</span>
+              </div>
+              <p style="font-size:0.78rem;color:var(--muted);margin-top:0.75rem;">Pill (99px). Frosted glass white 88% opacity + blur. Absolute positioned on card image top-left. Low-stock variant is amber.</p>
+            </div>
+          </div>
+          <div class="snippet">
+            <button class="snippet-copy">Copy</button>
+            <pre><code>&lt;span class="ui-chip active"&gt;Low light&lt;/span&gt;
+&lt;span class="badge"&gt;Native&lt;/span&gt;
+
+.ui-chip {
+  border-radius: 6px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.8rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.ui-chip.active {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+  background: var(--surface-color);
+  box-shadow: var(--shadow-sm);
+}
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--primary-light);
+  color: var(--accent-color);
+}</code></pre>
+          </div>
+        </div>
+
+        <!-- PLANT CARD -->
+        <span class="mono-label">Plant Card</span>
+        <div class="card">
+          <div style="display:flex;justify-content:center;padding:1rem 0 2.5rem;">
+
+            <div style="width:280px;flex-shrink:0;">
+              <div style="position:relative;aspect-ratio:1/1;border-radius:1.25rem;overflow:hidden;background:linear-gradient(135deg,#2d6a4f,#52b788);margin-bottom:0.75rem;">
+                <svg width="100%" height="100%" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" style="display:block;transition:transform 0.7s cubic-bezier(0.16,1,0.3,1);">
+                  <ellipse cx="200" cy="180" rx="60" ry="90" fill="rgba(255,255,255,0.08)" transform="rotate(-20 200 180)" />
+                  <ellipse cx="200" cy="180" rx="60" ry="90" fill="rgba(255,255,255,0.08)" transform="rotate(20 200 180)" />
+                  <line x1="200" y1="90" x2="200" y2="270" stroke="rgba(255,255,255,0.15)" stroke-width="3" />
+                </svg>
+                <button style="position:absolute;top:0.625rem;right:0.625rem;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,0.12);">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </button>
+                <span style="position:absolute;top:0.625rem;left:0.625rem;background:rgba(255,255,255,0.88);backdrop-filter:blur(8px);color:#111;padding:0.25rem 0.6rem;font-size:0.65rem;font-weight:800;border-radius:99px;text-transform:uppercase;letter-spacing:0.06em;">Rare</span>
+                <div style="position:absolute;bottom:0.625rem;left:0.625rem;right:0.625rem;background:rgba(255,255,255,0.95);backdrop-filter:blur(12px);color:#000;padding:0.5rem;border-radius:0.75rem;text-align:center;font-weight:700;font-size:0.75rem;display:flex;align-items:center;justify-content:center;gap:0.35rem;">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  Quick View
+                </div>
+              </div>
+              <div style="padding:0 0.15rem;">
+                <h3 style="font-size:0.9rem;font-weight:700;color:var(--text);margin:0 0 0.2rem;letter-spacing:-0.01em;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Meconopsis grandis</h3>
+                <span style="font-size:0.72rem;color:var(--muted);display:block;margin-bottom:0.35rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Flowering · Easy</span>
+                <div style="display:flex;justify-content:space-between;align-items:center;">
+                  <span style="font-weight:700;font-size:0.95rem;color:var(--text);">Nu. 450</span>
+                  <div style="display:flex;gap:0.375rem;align-items:center;">
+                    <button style="width:28px;height:28px;border-radius:50%;background:transparent;border:1px solid var(--border);color:var(--muted);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                    </button>
+                    <button style="width:28px;height:28px;border-radius:50%;background:transparent;border:1px solid var(--border);color:var(--text);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                    </button>
+                    <button style="padding:0 0.6rem;height:32px;border-radius:99px;background:var(--text);color:var(--bg);border:none;font-weight:700;font-size:0.72rem;cursor:pointer;white-space:nowrap;">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p style="font-family:'Outfit',sans-serif;font-weight:700;font-size:0.9rem;color:var(--text);margin:0 0 1.25rem;padding-top:1.5rem;border-top:1px solid var(--border);">Card anatomy</p>
+          <div id="plant-card-anatomy-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:0 2.5rem;">
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Image</span>
+              <span style="font-size:0.78rem;color:var(--muted);">1:1 square, 1.25rem radius, scale(1.05) on hover over 700ms</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Heart</span>
+              <span style="font-size:0.78rem;color:var(--muted);">34px circle, top-right, frosted glass rgba(255,255,255,0.88) + blur(8px)</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Badge</span>
+              <span style="font-size:0.78rem;color:var(--muted);">Top-left pill, frosted glass white, #111 text, 800 weight, uppercase</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Quick View</span>
+              <span style="font-size:0.78rem;color:var(--muted);">Slides up on desktop hover. Frosted glass bar, bottom of image, 0.75rem radius</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Name</span>
+              <span style="font-size:0.78rem;color:var(--muted);">0.9rem, weight 700, -0.01em tracking, single line truncated</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Meta</span>
+              <span style="font-size:0.78rem;color:var(--muted);">0.72rem, text-muted — categories + difficulty joined with ·</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Price</span>
+              <span style="font-size:0.78rem;color:var(--muted);">0.95rem, weight 700. Prefixed "Nu." for Ngultrum</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Share / Garden</span>
+              <span style="font-size:0.78rem;color:var(--muted);">28px circles, 1px border, Share2 (11px) + Plus (12px) icons. Desktop only — hidden on mobile.</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;padding:0.875rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5.5rem;flex-shrink:0;margin-top:0.1rem;">Add to Cart</span>
+              <span style="font-size:0.78rem;color:var(--muted);">Pill 99px, <strong>var(--text-main)</strong> bg (not primary), 32px height, 0.72rem weight 700. Turns #4ade80 + Check icon on success.</span>
+            </div>
+          </div>
+        </div>
+
+        <style>
+          @media (max-width: 640px) {
+            #plant-card-anatomy-grid { grid-template-columns: 1fr; }
+          }
+        </style>
+
+        <!-- EDITORIAL IMAGE -->
+        <span class="mono-label">Editorial Image Treatment</span>
+        <div class="card">
+          <div style="display:flex;gap:1.5rem;flex-wrap:wrap;align-items:center;">
+            <div style="display:flex;gap:0.75rem;align-items:center;">
+              <div class="editorial-img botanical-illustration" style="width:100px;height:100px;border-radius:var(--r-lg);filter:grayscale(100%) contrast(110%);transition:filter 0.5s, transform 0.5s;cursor:pointer;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="hsla(140,42%,18%,0.6)" stroke-width="1.5"><circle cx="12" cy="12" r="3" fill="hsla(140,42%,18%,0.25)"/><path d="M12 9C12 9 12 3 8 3C8 7 10 9 12 9Z" fill="hsla(140,42%,18%,0.3)"/><path d="M15 12C15 12 21 12 21 8C17 8 15 10 15 12Z" fill="hsla(140,42%,18%,0.3)"/><path d="M12 15C12 15 12 21 16 21C16 17 14 15 12 15Z" fill="hsla(140,42%,18%,0.3)"/><path d="M9 12C9 12 3 12 3 16C7 16 9 14 9 12Z" fill="hsla(140,42%,18%,0.3)"/></svg>
+              </div>
+              <span style="color:var(--muted);font-size:1.25rem;">→</span>
+              <div class="botanical-illustration alt" style="width:100px;height:100px;border-radius:var(--r-lg);">
+                <svg viewBox="0 0 24 24" fill="none" stroke="hsla(140,42%,18%,0.6)" stroke-width="1.5"><circle cx="12" cy="12" r="3" fill="hsla(140,42%,18%,0.25)"/><path d="M12 9C12 9 12 3 8 3C8 7 10 9 12 9Z" fill="hsla(140,42%,18%,0.3)"/><path d="M15 12C15 12 21 12 21 8C17 8 15 10 15 12Z" fill="hsla(140,42%,18%,0.3)"/><path d="M12 15C12 15 12 21 16 21C16 17 14 15 12 15Z" fill="hsla(140,42%,18%,0.3)"/><path d="M9 12C9 12 3 12 3 16C7 16 9 14 9 12Z" fill="hsla(140,42%,18%,0.3)"/></svg>
+              </div>
+            </div>
+            <p style="font-size:0.82rem;color:var(--muted);line-height:1.7;flex:1;min-width:200px;">Images default to <code class="tok">grayscale(100%) contrast(110%)</code>. On hover, colour reveals at <code class="tok">grayscale(0%) contrast(100%)</code> with scale(1.03). Used on editorial/about pages — not on plant cards. <em>(hover the left tile)</em></p>
+          </div>
+        </div>
+
+        <!-- MOTION -->
+        <span class="mono-label">Motion Principles</span>
+        <div class="card">
+          <div style="display:flex;flex-direction:column;">
+            <div style="display:flex;gap:1.5rem;align-items:baseline;padding:1.25rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.62rem;color:var(--forest);width:5rem;flex-shrink:0;">Fast</span>
+              <span style="font-size:0.85rem;color:var(--muted);">300ms cubic-bezier(0.2, 0.8, 0.2, 1) — icon hovers, chip selects, button states</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;align-items:baseline;padding:1.25rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.62rem;color:var(--forest);width:5rem;flex-shrink:0;">Normal</span>
+              <span style="font-size:0.85rem;color:var(--muted);">500ms cubic-bezier(0.2, 0.8, 0.2, 1) — card hovers, colour reveals, theme transitions</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;align-items:baseline;padding:1.25rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.62rem;color:var(--forest);width:5rem;flex-shrink:0;">Slow</span>
+              <span style="font-size:0.85rem;color:var(--muted);">800ms cubic-bezier(0.2, 0.8, 0.2, 1) — page entrances, hero reveals (heroReveal keyframe)</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;align-items:baseline;padding:1.25rem 0;border-bottom:1px solid var(--border);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.62rem;color:var(--forest);width:5rem;flex-shrink:0;">Sheets</span>
+              <span style="font-size:0.85rem;color:var(--muted);">380ms cubic-bezier(0.16, 1, 0.3, 1) — bottom sheet / modal slide-up (slideUp keyframe)</span>
+            </div>
+            <div style="display:flex;gap:1.5rem;align-items:baseline;padding:1.25rem 0;">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.62rem;color:var(--forest);width:5rem;flex-shrink:0;">Card image</span>
+              <span style="font-size:0.85rem;color:var(--muted);">700ms cubic-bezier(0.16, 1, 0.3, 1) — plant card image scale(1.05) on hover</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<style>
+  .editorial-img:hover { filter: grayscale(0%) contrast(100%) !important; transform: scale(1.03); }
+</style>
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

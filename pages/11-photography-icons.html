@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photography, Icons &amp; Accessibility — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+  <style>
+    .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+    .photo-tile { aspect-ratio: 4/5; border-radius: var(--r-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 1rem; font-size: 0.7rem; color: var(--muted); border: 1px solid var(--border); }
+    .photo-tile.good { background: linear-gradient(160deg, hsl(140,28%,90%), hsl(140,30%,70%)); }
+    .photo-tile.bad { background: hsl(0,0%,92%); filter: saturate(2) contrast(1.4); }
+    .photo-tile .emoji { font-size: 2rem; }
+    .icon-style-row { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; margin-top: 1.5rem; }
+    .icon-style-tile { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
+    .icon-style-tile svg { width: 32px; height: 32px; color: var(--forest); }
+    .icon-style-label { font-family: 'Roboto Mono', monospace; font-size: 0.6rem; color: var(--muted); text-align: center; }
+    .contrast-row { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.5rem; }
+    .contrast-item { display: flex; align-items: center; gap: 1rem; padding: 0.75rem 1rem; border-radius: var(--r-md); border: 1px solid var(--border); }
+    .contrast-swatch { width: 100px; height: 44px; border-radius: var(--r-sm); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 600; flex-shrink: 0; }
+    .contrast-ratio { font-family: 'Roboto Mono', monospace; font-size: 0.7rem; color: var(--muted); }
+    .contrast-pass { color: var(--forest); font-weight: 700; }
+    .contrast-fail { color: hsl(0,60%,55%); font-weight: 700; }
+    .changelog-item { display: flex; gap: 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+    .changelog-item:last-child { border-bottom: none; }
+    .changelog-version { font-family: 'Roboto Mono', monospace; font-size: 0.7rem; color: var(--forest); width: 4.5rem; flex-shrink: 0; }
+    .changelog-date { font-family: 'Roboto Mono', monospace; font-size: 0.6rem; color: var(--muted); display: block; margin-bottom: 0.35rem; }
+    .changelog-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+  </style>
+</head>
+<body data-page="photography">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">11 — Photography, Icons &amp; Accessibility</p>
+        <h2 class="section-title">The details<br/><em class="accent">that hold it together.</em></h2>
+        <p class="section-body">
+          Photography sets the mood, icons carry the interface, and accessibility makes sure everyone can use both. This page closes the loop with the practical standards that don't fit neatly into color or type.
+        </p>
+
+        <!-- PHOTOGRAPHY -->
+        <span class="mono-label">Photography</span>
+        <div class="card">
+          <div class="photo-grid">
+            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V8"/><path d="M12 8C12 8 4 8 4 2C10 2 12 5 12 8Z"/><path d="M12 13C12 13 20 13 20 6C13 6 12 9.5 12 13Z"/></svg></span>Natural light, soft shadows</div>
+            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21V10"/><path d="M5 10h14l-1.5-5h-11L5 10z"/><path d="M9 10v11M15 10v11"/></svg></span>Neutral backgrounds — stone, wood, linen</div>
+            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 9C12 9 12 3 8 3C8 7 10 9 12 9Z"/></svg></span>Macro detail on leaf texture &amp; form</div>
+            <div class="photo-tile bad"><span class="emoji">📸</span>Oversaturated, flash-lit</div>
+            <div class="photo-tile bad"><span class="emoji">🏷️</span>Cluttered backgrounds, busy props</div>
+          </div>
+          <div style="margin-top:1.75rem;display:flex;flex-direction:column;gap:0.6rem;">
+            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Light:</strong> soft, diffused, natural daylight. Avoid harsh flash or studio strobes that flatten texture.</p>
+            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Color:</strong> true-to-life, slightly desaturated. Greens should match the brand's muted forest palette, not neon.</p>
+            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Composition:</strong> generous negative space. Subject occupies a third of the frame; the rest is breathing room.</p>
+            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Editorial pages</strong> use the grayscale → color hover treatment from <a href="06-ui-patterns.html" style="color:var(--forest);">UI Patterns</a> — product/listing photography stays in full color always.</p>
+          </div>
+        </div>
+
+        <!-- ICONOGRAPHY -->
+        <span class="mono-label">Iconography</span>
+        <div class="card">
+          <div class="icon-style-row">
+            <div class="icon-style-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/></svg>
+              <span class="icon-style-label">2px stroke</span>
+            </div>
+            <div class="icon-style-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/></svg>
+              <span class="icon-style-label">Rounded joins</span>
+            </div>
+            <div class="icon-style-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span class="icon-style-label">24×24 viewBox</span>
+            </div>
+            <div class="icon-style-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span class="icon-style-label">No fills</span>
+            </div>
+          </div>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:1.5rem;line-height:1.7;">
+            All interface icons follow the <a href="https://lucide.dev" style="color:var(--forest);">Lucide</a>-style convention already used across this brandbook (see UI Patterns): 24×24 viewBox, 2px stroke, round caps and joins, no fills. Icon color inherits <code class="tok">currentColor</code> so it adapts automatically between light and dark themes. Default size is 18–20px in UI, 14px in dense rows (filters, badges).
+          </p>
+        </div>
+
+        <!-- ACCESSIBILITY -->
+        <span class="mono-label">Accessibility &amp; Contrast</span>
+        <div class="card">
+          <div class="contrast-row">
+            <div class="contrast-item">
+              <div class="contrast-swatch" style="background:hsl(150,20%,10%);color:hsl(150,15%,97%);">Text on BG</div>
+              <span class="contrast-ratio">Deep Bark on Botanical White — <span class="contrast-pass">15.8:1 — AAA</span></span>
+            </div>
+            <div class="contrast-item">
+              <div class="contrast-swatch" style="background:hsl(140,42%,24%);color:#fff;">Primary Btn</div>
+              <span class="contrast-ratio">White on Deep Forest — <span class="contrast-pass">8.2:1 — AAA</span></span>
+            </div>
+            <div class="contrast-item">
+              <div class="contrast-swatch" style="background:hsl(150,15%,97%);color:hsl(150,10%,40%);border:1px solid var(--border);">Muted Text</div>
+              <span class="contrast-ratio">Muted Slate on Botanical White — <span class="contrast-pass">4.7:1 — AA</span></span>
+            </div>
+            <div class="contrast-item">
+              <div class="contrast-swatch" style="background:hsl(140,26%,94%);color:hsl(140,30%,62%);">Accent on Wash</div>
+              <span class="contrast-ratio">Logo Sage on Forest Wash — <span class="contrast-fail">2.1:1 — Decorative only, not for text</span></span>
+            </div>
+          </div>
+          <ul class="rule-list" style="margin-top:1.5rem;">
+            <li>Body text and UI labels must hit WCAG AA (4.5:1) minimum — use <code class="tok">--text-main</code> or <code class="tok">--text-muted</code>, never <code class="tok">--accent-color</code> for body copy</li>
+            <li>All interactive elements (buttons, chips, theme toggle) need a visible focus state — rely on the browser default outline or add <code class="tok">box-shadow: 0 0 0 2px var(--primary-color)</code></li>
+            <li>Every <code class="tok">&lt;img&gt;</code> needs meaningful <code class="tok">alt</code> text; the logo "o" replacements use <code class="tok">alt="o"</code> since they're inline letters, not standalone images</li>
+            <li>Copy-to-clipboard actions must also be reachable and operable via keyboard (Enter/Space on a focused element)</li>
+            <li>Don't rely on color alone — the active filter chip example pairs a border + background change with the color shift</li>
+          </ul>
+        </div>
+
+        <!-- CHANGELOG -->
+        <span class="mono-label">Changelog</span>
+        <div class="card">
+          <div class="changelog-item">
+            <span class="changelog-version">v1.1</span>
+            <div class="changelog-desc">
+              <span class="changelog-date">2026</span>
+              Added Brand Collaterals (business cards, social templates, plant tags, packaging) and this Photography/Iconography/Accessibility page. Introduced site-wide light/dark theme toggle, prev/next page navigation, copyable UI code snippets, multi-format logo exports (SVG/PNG/favicon set), and a downloadable brand asset bundle.
+            </div>
+          </div>
+          <div class="changelog-item">
+            <span class="changelog-version">v1.0</span>
+            <div class="changelog-desc">
+              <span class="changelog-date">2026</span>
+              Initial release — converted the single-file brand book into a multi-page reference covering Brand Story, Logo System, Color, Typography, Voice &amp; Tone, UI Patterns, Dark Mode, Spacing &amp; Grid, and exportable Design Tokens.
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

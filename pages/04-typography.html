@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typography — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+</head>
+<body data-page="typography">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">04 — Typography</p>
+        <h2 class="section-title">Three voices,<br/><em class="accent">one system.</em></h2>
+        <p class="section-body">
+          Outfit carries structure and authority. Inter carries information. Georgia — always italic, always restrained — carries feeling. Roboto Mono labels and annotates.
+        </p>
+
+        <div style="margin-top:3.5rem;">
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Outfit, weight 800, letter-spacing -0.04em">Outfit — Display / 800 — Letter-spacing -0.04em</p>
+            <p class="type-specimen-display">Most plants are grown.<br/>These are <em style="font-weight:400;font-style:italic;font-family:Georgia,serif;color:var(--forest);font-size:0.9em">found.</em></p>
+          </div>
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Outfit, weight 800, letter-spacing -0.03em">Outfit — Heading 1 / 800 — Letter-spacing -0.03em</p>
+            <p class="type-specimen-heading">Cultivating a greener, <em style="font-family:Georgia,serif;font-weight:400;color:var(--forest)">smarter</em> future.</p>
+          </div>
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Outfit, weight 700, letter-spacing -0.02em">Outfit — Heading 2 / 700 — Letter-spacing -0.02em</p>
+            <p class="type-specimen-subheading">Exceptional specimens thriving in indoor climates.</p>
+          </div>
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Inter, weight 400, line-height 1.75">Inter — Body / 400 — Line-height 1.75</p>
+            <p class="type-specimen-body"><span style="display:inline-flex;align-items:center;">N<img src="../assets/logo.png" alt="o" class="forest-on-light logo-mark" />ri</span> translates to the natural prosperity of Bhutan. We deliver this curated, living wealth directly to your space. Every plant in the archive has been found — not farmed.</p>
+          </div>
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Georgia italic, weight 400, color var(--forest)">Georgia — Editorial Italic / 400 — Deep forest, sparingly</p>
+            <p class="type-specimen-italic">found. &nbsp; provided. &nbsp; smarter. &nbsp; Bhutan.</p>
+          </div>
+
+          <div class="type-row">
+            <p class="type-meta" data-copy="Roboto Mono, weight 500, letter-spacing 0.15em, uppercase">Roboto Mono — Label / 500 — Letter-spacing 0.15em, uppercase</p>
+            <p class="type-specimen-label">The Wealth of Nature &nbsp;·&nbsp; 01 / Curator &nbsp;·&nbsp; Vol. 01 — Botanical Syntax</p>
+          </div>
+
+        </div>
+
+        <div style="margin-top:3.5rem;padding:2.5rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-xl);">
+          <p class="section-label" style="margin-bottom:2rem;">Hierarchy Summary <span style="font-size:0.6rem;font-weight:400;text-transform:none;letter-spacing:0;opacity:0.6;">(click a row to copy)</span></p>
+          <div style="display:flex;flex-direction:column;">
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--border);" data-copy="Display: Outfit 800, clamp(3.5rem, ..., 7rem), letter-spacing -0.04em">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">Display</span>
+              <span style="font-size:0.85rem;color:var(--text);">Outfit 800 · clamp(3.5rem → 7rem) · −0.04em</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--border);" data-copy="H1: Outfit 800, clamp(2.5rem, ..., 5rem), letter-spacing -0.03em">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">H1</span>
+              <span style="font-size:0.85rem;color:var(--text);">Outfit 800 · clamp(2.5rem → 5rem) · −0.03em</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--border);" data-copy="H2: Outfit 700, clamp(1.75rem, ..., 3rem), letter-spacing -0.02em">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">H2</span>
+              <span style="font-size:0.85rem;color:var(--text);">Outfit 700 · clamp(1.75rem → 3rem) · −0.02em</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--border);" data-copy="Body: Inter 400, 1rem, line-height 1.75">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">Body</span>
+              <span style="font-size:0.85rem;color:var(--text);">Inter 400 · 1rem · line-height 1.75</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--border);" data-copy="Label: Roboto Mono 500, 0.65-0.75rem, 0.15em uppercase">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">Label</span>
+              <span style="font-size:0.85rem;color:var(--text);">Roboto Mono 500 · 0.65–0.75rem · 0.15em uppercase</span>
+            </div>
+            <div style="display:flex;align-items:baseline;gap:1.5rem;padding:1.25rem 0;" data-copy="Editorial: Georgia italic 400, deep forest only, sparingly">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:var(--forest);width:5rem;flex-shrink:0;">Editorial</span>
+              <span style="font-size:0.85rem;color:var(--text);">Georgia italic 400 · deep forest only · sparingly</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>

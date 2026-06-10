@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Mode — NOri Brand Guidelines</title>
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/brand.css" />
+</head>
+<body data-page="dark-mode">
+<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+
+<button class="nav-toggle" aria-label="Toggle navigation">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+</button>
+
+<div class="app">
+  <aside class="sidebar">
+    <a href="../index.html" class="sidebar-brand">
+      <img src="../assets/logo.png" alt="NOri logo" />
+      <span class="sidebar-brand-text">NOri Botanical<small>Brand Guidelines</small></span>
+    </a>
+    <nav class="sidebar-nav">
+      <a href="../index.html" data-page="home"><span class="num">—</span>Overview</a>
+      <a href="01-brand-story.html" data-page="brand-story"><span class="num">01</span>Brand Story</a>
+      <a href="02-logo.html" data-page="logo"><span class="num">02</span>Logo System</a>
+      <a href="03-color.html" data-page="color"><span class="num">03</span>Color Palette</a>
+      <a href="04-typography.html" data-page="typography"><span class="num">04</span>Typography</a>
+      <a href="05-voice-tone.html" data-page="voice"><span class="num">05</span>Voice &amp; Tone</a>
+      <a href="06-ui-patterns.html" data-page="ui-patterns"><span class="num">06</span>UI Patterns</a>
+      <a href="07-dark-mode.html" data-page="dark-mode"><span class="num">07</span>Dark Mode</a>
+      <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
+      <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
+      <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+    </nav>
+    <div class="sidebar-foot">
+      <span>v1.1 · 2026 · Bhutan</span>
+      <button class="theme-toggle" aria-label="Toggle dark theme">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="page">
+      <section>
+        <p class="section-label">07 — Dark Mode</p>
+        <h2 class="section-title">Midnight<br/><em class="accent">conservatory.</em></h2>
+        <p class="section-body">
+          Dark mode is not an afterthought — it's an alternate gallery. A conservatory at night, where specimens are lit individually against deep green-black shadow.
+        </p>
+
+        <div class="dark-panel">
+
+          <p class="section-label" style="margin-bottom:2rem;">Complete Dark Palette <span style="font-size:0.6rem;font-weight:400;text-transform:none;letter-spacing:0;opacity:0.6;">(click to copy)</span></p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1.25rem;">
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(150, 15%, 4%)">
+              <div style="height:64px;background:hsl(150,15%,4%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Background</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(150, 15%, 4%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--bg-color</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(150, 12%, 8%)">
+              <div style="height:64px;background:hsl(150,12%,8%);border-bottom:1px solid rgba(255,255,255,0.06);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Surface</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(150, 12%, 8%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--surface-color</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(150, 15%, 92%)">
+              <div style="height:64px;background:hsl(150,15%,92%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Text Main</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(150, 15%, 92%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--text-main</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(150, 10%, 65%)">
+              <div style="height:64px;background:hsl(150,10%,65%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Text Muted</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(150, 10%, 65%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--text-muted</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(140, 30%, 62%)">
+              <div style="height:64px;background:hsl(140,30%,62%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Primary</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(140, 30%, 62%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--primary-color</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(140, 26%, 12%)">
+              <div style="height:64px;background:hsl(140,26%,12%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Primary Light</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(140, 26%, 12%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--primary-light</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="hsl(35, 40%, 65%)">
+              <div style="height:64px;background:hsl(35,40%,65%);"></div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Secondary</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">hsl(35, 40%, 65%)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--secondary-color</p>
+              </div>
+            </div>
+
+            <div style="border-radius:var(--r-lg);overflow:hidden;border:1px solid rgba(255,255,255,0.06);" data-copy="rgba(255,255,255,0.08)">
+              <div style="height:64px;display:flex;align-items:center;justify-content:center;background:hsl(150,12%,10%);">
+                <div style="width:80%;height:1px;background:rgba(255,255,255,0.08);"></div>
+              </div>
+              <div style="background:hsl(150,12%,8%);padding:1.25rem;">
+                <p style="font-family:'Outfit',sans-serif;font-weight:600;font-size:0.75rem;color:#fff;margin-bottom:0.15rem;">Border</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.58rem;color:rgba(255,255,255,0.3);">rgba(255,255,255, 0.08)</p>
+                <p style="font-family:'Roboto Mono',monospace;font-size:0.55rem;color:rgba(255,255,255,0.2);margin-top:0.1rem;">--border-color</p>
+              </div>
+            </div>
+
+          </div>
+
+          <p class="section-label" style="margin-bottom:2rem;margin-top:3.5rem;">Key Differences from Light Mode</p>
+          <div style="display:flex;flex-direction:column;gap:0;">
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.06);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">--primary-color</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;">Becomes logo sage <code class="tok" style="color:hsl(140,30%,62%);background:transparent;">hsl(140,30%,62%)</code> — the logo's natural value works beautifully on dark ground</span>
+            </div>
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.06);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">.btn-primary</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;">Sage bg + white text. Hover: <code class="tok" style="background:transparent;">brightness(1.1)</code></span>
+            </div>
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.06);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">Add to Cart</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;"><code class="tok" style="background:transparent;">var(--text-main)</code> = near-white bg, near-black text — high contrast pill</span>
+            </div>
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.06);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">Logo mark</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;"><code class="tok" style="background:transparent;">brightness(1.5) saturate(1.4)</code> + sage drop-shadow glow — logo becomes luminous</span>
+            </div>
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;border-bottom:1px solid rgba(255,255,255,0.06);">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">Navbar glass</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;"><code class="tok" style="background:transparent;">hsla(150,15%,4%,0.85)</code> + blur(24px) — dark frosted glass</span>
+            </div>
+            <div style="display:flex;gap:2rem;padding:1.25rem 0;">
+              <span style="font-family:'Roboto Mono',monospace;font-size:0.6rem;color:hsl(140,30%,62%);width:8rem;flex-shrink:0;margin-top:0.15rem;">Border</span>
+              <span style="font-size:0.88rem;color:rgba(255,255,255,0.5);line-height:1.6;">Switches from green-tinted to neutral white 8% opacity — softer, less directional</span>
+            </div>
+          </div>
+
+          <div class="dark-mode-cta">
+            <p class="dark-mode-cta-title">See it live, not just here.</p>
+            <p class="dark-mode-cta-body">
+              Use the <strong>theme toggle</strong> at the bottom of the sidebar to switch the entire brandbook to dark mode — every button, card, badge, and the logo's glow effect adapts in real time. Try it on
+              <a href="06-ui-patterns.html">UI Patterns</a> to see the plant card, chips, and buttons respond.
+            </p>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../assets/js/app.js"></script>
+</body>
+</html>
