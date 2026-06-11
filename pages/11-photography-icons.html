@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Photography, Icons &amp; Accessibility — NOri Brand Guidelines</title>
+  <title>Icons &amp; Accessibility — NOri Brand Guidelines</title>
   <link rel="icon" href="../assets/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
@@ -11,11 +11,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;700;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../assets/css/brand.css" />
   <style>
-    .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
-    .photo-tile { aspect-ratio: 4/5; border-radius: var(--r-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.5rem; text-align: center; padding: 1rem; font-size: 0.7rem; color: var(--muted); border: 1px solid var(--border); }
-    .photo-tile.good { background: linear-gradient(160deg, hsl(140,28%,90%), hsl(140,30%,70%)); }
-    .photo-tile.bad { background: hsl(0,0%,92%); filter: saturate(2) contrast(1.4); }
-    .photo-tile .emoji { font-size: 2rem; }
     .icon-style-row { display: flex; gap: 1.5rem; flex-wrap: wrap; align-items: center; margin-top: 1.5rem; }
     .icon-style-tile { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; }
     .icon-style-tile svg { width: 32px; height: 32px; color: var(--forest); }
@@ -58,7 +53,7 @@
       <a href="08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
       <a href="09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
       <a href="10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
-      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+      <a href="11-photography-icons.html" data-page="photography"><span class="num">11</span>Icons &amp; A11y</a>
     </nav>
     <div class="sidebar-foot">
       <span>v1.1 · 2026 · Bhutan</span>
@@ -72,29 +67,11 @@
   <main class="main">
     <div class="page">
       <section>
-        <p class="section-label">11 — Photography, Icons &amp; Accessibility</p>
+        <p class="section-label">11 — Icons &amp; Accessibility</p>
         <h2 class="section-title">The details<br/><em class="accent">that hold it together.</em></h2>
         <p class="section-body">
-          Photography sets the mood, icons carry the interface, and accessibility makes sure everyone can use both. This page closes the loop with the practical standards that don't fit neatly into color or type.
+          Icons carry the interface, and accessibility makes sure everyone can use it. This page closes the loop with the practical standards that don't fit neatly into color or type.
         </p>
-
-        <!-- PHOTOGRAPHY -->
-        <span class="mono-label">Photography</span>
-        <div class="card">
-          <div class="photo-grid">
-            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22V8"/><path d="M12 8C12 8 4 8 4 2C10 2 12 5 12 8Z"/><path d="M12 13C12 13 20 13 20 6C13 6 12 9.5 12 13Z"/></svg></span>Natural light, soft shadows</div>
-            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21V10"/><path d="M5 10h14l-1.5-5h-11L5 10z"/><path d="M9 10v11M15 10v11"/></svg></span>Neutral backgrounds — stone, wood, linen</div>
-            <div class="photo-tile good"><span class="emoji"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 9C12 9 12 3 8 3C8 7 10 9 12 9Z"/></svg></span>Macro detail on leaf texture &amp; form</div>
-            <div class="photo-tile bad"><span class="emoji">📸</span>Oversaturated, flash-lit</div>
-            <div class="photo-tile bad"><span class="emoji">🏷️</span>Cluttered backgrounds, busy props</div>
-          </div>
-          <div style="margin-top:1.75rem;display:flex;flex-direction:column;gap:0.6rem;">
-            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Light:</strong> soft, diffused, natural daylight. Avoid harsh flash or studio strobes that flatten texture.</p>
-            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Color:</strong> true-to-life, slightly desaturated. Greens should match the brand's muted forest palette, not neon.</p>
-            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Composition:</strong> generous negative space. Subject occupies a third of the frame; the rest is breathing room.</p>
-            <p style="font-size:0.85rem;color:var(--muted);"><strong style="color:var(--text);">Editorial pages</strong> use the grayscale → color hover treatment from <a href="06-ui-patterns.html" style="color:var(--forest);">UI Patterns</a> — product/listing photography stays in full color always.</p>
-          </div>
-        </div>
 
         <!-- ICONOGRAPHY -->
         <span class="mono-label">Iconography</span>
@@ -146,7 +123,7 @@
           <ul class="rule-list" style="margin-top:1.5rem;">
             <li>Body text and UI labels must hit WCAG AA (4.5:1) minimum — use <code class="tok">--text-main</code> or <code class="tok">--text-muted</code>, never <code class="tok">--accent-color</code> for body copy</li>
             <li>All interactive elements (buttons, chips, theme toggle) need a visible focus state — rely on the browser default outline or add <code class="tok">box-shadow: 0 0 0 2px var(--primary-color)</code></li>
-            <li>Every <code class="tok">&lt;img&gt;</code> needs meaningful <code class="tok">alt</code> text; the logo "o" replacements use <code class="tok">alt="o"</code> since they're inline letters, not standalone images</li>
+            <li>Every <code class="tok">&lt;img&gt;</code> needs meaningful <code class="tok">alt</code> text; the logo "o" in "N<span class="nori-o"></span>ri" is a decorative <code class="tok">.nori-o</code> mask span (inline letterform, not a standalone image), so it carries no <code class="tok">alt</code></li>
             <li>Copy-to-clipboard actions must also be reachable and operable via keyboard (Enter/Space on a focused element)</li>
             <li>Don't rely on color alone — the active filter chip example pairs a border + background change with the color shift</li>
           </ul>

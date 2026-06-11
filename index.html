@@ -12,7 +12,15 @@
   <link rel="stylesheet" href="assets/css/brand.css" />
 </head>
 <body data-page="home">
-<script>(function(){try{if(localStorage.getItem('nori-theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<script>
+  (function(){
+    try{
+      if(localStorage.getItem('nori-theme')==='dark') {
+        document.documentElement.setAttribute('data-theme','dark');
+      }
+    }catch(e){}
+  })();
+</script>
 
 <button class="nav-toggle" aria-label="Toggle navigation">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -36,7 +44,7 @@
       <a href="pages/08-spacing-grid.html" data-page="spacing"><span class="num">08</span>Spacing &amp; Grid</a>
       <a href="pages/09-tokens.html" data-page="tokens"><span class="num">09</span>Design Tokens</a>
       <a href="pages/10-collaterals.html" data-page="collaterals"><span class="num">10</span>Brand Collaterals</a>
-      <a href="pages/11-photography-icons.html" data-page="photography"><span class="num">11</span>Photo, Icons &amp; A11y</a>
+      <a href="pages/11-photography-icons.html" data-page="photography"><span class="num">11</span>Icons &amp; A11y</a>
     </nav>
     <div class="sidebar-foot">
       <span>v1.1 · 2026 · Bhutan</span>
@@ -53,7 +61,7 @@
       <div class="cover-inner">
         <img src="assets/logo.png" alt="NOri Logo" class="cover-logo" />
         <p class="cover-eyebrow">Brand Identity Guidelines</p>
-        <h1 class="cover-title"><span style="display:inline-flex;align-items:center;">N<img src="assets/logo.png" alt="o" style="height:0.7em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);" />ri</span><br/>Botanical</h1>
+        <h1 class="cover-title">N<span class="nori-o nori-o-lg"></span>ri<br/>Botanical</h1>
         <p class="cover-subtitle">Connecting you with nature.</p>
         <p class="cover-meta">Version 1.0 &nbsp;·&nbsp; 2026 &nbsp;·&nbsp; Bhutan</p>
       </div>
@@ -64,7 +72,7 @@
         <p class="section-label">Start Here</p>
         <h2 class="section-title">A living brand system,<br/><em class="accent">not a PDF.</em></h2>
         <p class="section-body">
-          This is the working brand guideline for <span style="display:inline-flex;align-items:center;">N<img src="assets/logo.png" alt="o" class="forest-on-light logo-mark" />ri</span> Botanical — every token, component, and rule used across the product, kept in one reusable, navigable reference. Click any color, code value, or token below to copy it directly into your project.
+          This is the working brand guideline for N<span class="nori-o"></span>ri Botanical — every token, component, and rule used across the product, kept in one reusable, navigable reference. Click any color, code value, or token below to copy it directly into your project.
         </p>
 
         <div class="overview-grid">
@@ -120,8 +128,8 @@
           </a>
           <a class="overview-card" href="pages/11-photography-icons.html">
             <span class="num">11</span>
-            <span class="title">Photo, Icons &amp; A11y</span>
-            <span class="desc">Photography style, iconography rules, contrast checks, and changelog.</span>
+            <span class="title">Icons &amp; A11y</span>
+            <span class="desc">Iconography rules, contrast checks, and changelog.</span>
           </a>
         </div>
 
@@ -136,7 +144,7 @@
 
     <div class="cover" style="min-height:50vh;">
       <div class="cover-inner">
-        <p class="cover-eyebrow" style="display:inline-flex;align-items:center;gap:0;">N<img src="assets/logo.png" alt="o" style="height:0.85em;width:auto;margin:0 0.05em;filter:brightness(0) invert(1);opacity:0.6;" />ri Botanical</p>
+        <p style="font-family:'Outfit',sans-serif;font-weight:700;font-size:1.1rem;letter-spacing:-0.02em;text-transform:none;color:hsla(140, 40%, 75%, 0.8);margin-bottom:1.5rem;">N<span class="nori-o" style="opacity:0.6;"></span>ri Botanical</p>
         <p style="font-family:Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.5rem,4vw,2.5rem);color:rgba(255,255,255,0.55);margin-bottom:1.5rem;">"Connecting you with nature."</p>
         <p class="cover-meta">noribotanical.com &nbsp;·&nbsp; noribotanical@gmail.com &nbsp;·&nbsp; Bhutan</p>
       </div>

@@ -11,6 +11,9 @@
 :root {
   /* ── Brand colors ── */
   --forest:      hsl(140, 42%, 24%);
+  --forest-fixed: hsl(140, 42%, 24%);
+  --text-fixed:  hsl(150, 20%, 10%);
+  --muted-fixed: hsl(150, 10%, 40%);
   --forest-glow: hsla(140, 42%, 24%, 0.18);
   --forest-wash: hsl(140, 26%, 94%);
   --gold:        hsl(35, 30%, 55%);
@@ -71,14 +74,18 @@ body {
   transition: background 0.3s var(--ease, ease), color 0.3s var(--ease, ease);
 }
 
-/* ── Logo O mark ── */
+/* ── Logo O mark ──
+   Renders the brand "o" as a solid currentColor shape via CSS mask, so it
+   automatically matches whatever text color is correct for its context
+   (light mode, dark mode, forest backgrounds) without per-instance filters. */
 .nori-o {
   display: inline-block;
   width: 0.85em;
   height: 0.85em;
   vertical-align: middle;
+  transform: translateY(-0.1em);
   margin: 0 0.05em;
-  background: var(--forest);
+  background: currentColor;
   flex-shrink: 0;
   -webkit-mask-image: var(--logo-url, url('../logo.png'));
   -webkit-mask-size: contain;
@@ -90,22 +97,16 @@ body {
   mask-position: center;
 }
 .nori-o-lg { width: 0.7em; height: 0.7em; }
-.nori-o-white { background: #fff; }
-.nori-o-dark { background: hsl(140, 30%, 62%); }
-
-img.logo-mark {
-  height: 0.85em; width: auto; margin: 0 0.05em; vertical-align: middle;
-}
-.forest-on-light { filter: brightness(0.65) saturate(1.2); }
-.forest-on-dark {
-  filter: brightness(1.6) saturate(1.2)
-    drop-shadow(0 0 8px hsla(140, 42%, 35%, 0.8))
+.nori-o-on-dark {
+  background: #fff;
+  filter: drop-shadow(0 0 8px hsla(140, 42%, 35%, 0.8))
     drop-shadow(0 0 20px hsla(140, 42%, 28%, 0.4));
 }
-.forest-on-forest { filter: brightness(2.2) saturate(0.3); }
-.invert-white { filter: brightness(0) invert(1); }
+.nori-o-on-forest { background: hsl(140, 45%, 78%); }
 
-[data-theme="dark"] .forest-on-light {
+/* Tints the green logo.png for placement on light surfaces; brightens for dark mode */
+.logo-tint { filter: brightness(0.65) saturate(1.2); }
+[data-theme="dark"] .logo-tint {
   filter: brightness(1.6) saturate(1.2)
     drop-shadow(0 0 8px hsla(140, 42%, 35%, 0.8))
     drop-shadow(0 0 20px hsla(140, 42%, 28%, 0.4));
@@ -123,7 +124,7 @@ img.logo-mark {
 .sidebar {
   width: var(--sidebar-w);
   flex-shrink: 0;
-  background: var(--forest);
+  background: var(--forest-fixed);
   color: #fff;
   position: sticky;
   top: 0;
@@ -215,7 +216,7 @@ img.logo-mark {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  background: var(--forest);
+  background: var(--forest-fixed);
   color: #fff;
   border: none;
   align-items: center;
@@ -389,12 +390,12 @@ em.accent { font-family: Georgia, serif; font-weight: 400; font-style: italic; c
 /* ── Logo section ── */
 .logo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3.5rem; }
 .logo-demo { border-radius: var(--r-xl); padding: 4rem 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 1.75rem; border: 1px solid var(--border); }
-.logo-demo.on-light  { background: var(--surface); }
+.logo-demo.on-light  { background: #fff; }
 .logo-demo.on-dark   { background: var(--dark-bg); }
-.logo-demo.on-forest { background: var(--forest); }
+.logo-demo.on-forest { background: var(--forest-fixed); }
 .logo-demo.on-gold   { background: var(--gold-light); }
 .logo-img { width: 64px; height: 64px; }
-.logo-wordmark { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; display: flex; align-items: center; }
+.logo-wordmark { font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; }
 .demo-label { font-family: 'Roboto Mono', monospace; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; }
 .logo-clearspace { margin-top: 3.5rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-xl); padding: 3rem; display: flex; align-items: center; justify-content: center; }
 .clearspace-inner { position: relative; display: inline-flex; }
@@ -489,7 +490,7 @@ code.tok { font-family: 'Roboto Mono', monospace; font-size: 0.75em; background:
 /* ── Cover (home page) ── */
 .cover {
   min-height: 100vh;
-  background: var(--forest);
+  background: var(--forest-fixed);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -511,7 +512,6 @@ code.tok { font-family: 'Roboto Mono', monospace; font-size: 0.75em; background:
 .cover-logo { width: 96px; height: 96px; margin: 0 auto 2.5rem; filter: brightness(1.8) saturate(0.6); }
 .cover-eyebrow { font-family: 'Roboto Mono', monospace; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: hsla(140, 40%, 75%, 0.8); margin-bottom: 1.5rem; }
 .cover-title { font-family: 'Outfit', sans-serif; font-size: clamp(3rem, 9vw, 6rem); font-weight: 800; letter-spacing: -0.04em; line-height: 0.95; color: #fff; margin-bottom: 0.5rem; }
-.cover-title .nori-o { background: #fff; }
 .cover-subtitle { font-family: Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(1.2rem, 3vw, 1.6rem); color: hsla(140, 30%, 80%, 0.8); margin-bottom: 3rem; }
 .cover-meta { font-family: 'Roboto Mono', monospace; font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: hsla(255, 100%, 100%, 0.25); }
 
