@@ -42,21 +42,6 @@ document.addEventListener('DOMContentLoaded', () => {
     chip.addEventListener('click', () => chip.classList.toggle('active'));
   });
 
-  // ── Site-wide theme toggle ──
-  const themeBtn = document.querySelector('.theme-toggle');
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-      if (isDark) {
-        document.documentElement.removeAttribute('data-theme');
-        localStorage.setItem('nori-theme', 'light');
-      } else {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        localStorage.setItem('nori-theme', 'dark');
-      }
-    });
-  }
-
   // ── Prev / next page navigation ──
   const pageOrder = [
     { page: 'home', href: 'index.html', label: 'Overview' },

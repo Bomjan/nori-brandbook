@@ -48,21 +48,6 @@
   --sidebar-w: 264px;
 }
 
-/* ── Site-wide dark theme ── */
-[data-theme="dark"] {
-  --forest:      hsl(140, 30%, 62%);
-  --forest-glow: hsla(140, 30%, 62%, 0.18);
-  --forest-wash: hsl(140, 26%, 12%);
-  --gold:        hsl(35, 40%, 65%);
-  --gold-light:  hsla(35, 40%, 65%, 0.12);
-  --bg:          hsl(150, 15%, 4%);
-  --surface:     hsl(150, 12%, 8%);
-  --text:        hsl(150, 15%, 92%);
-  --muted:       hsl(150, 10%, 65%);
-  --border:      rgba(255, 255, 255, 0.08);
-  --accent:      hsl(140, 30%, 62%);
-}
-
 html { scroll-behavior: smooth; overflow-x: hidden; }
 
 body {
@@ -104,13 +89,8 @@ body {
 }
 .nori-o-on-forest { background: hsl(140, 45%, 78%); }
 
-/* Tints the green logo.png for placement on light surfaces; brightens for dark mode */
+/* Tints the green logo.png for placement on light surfaces */
 .logo-tint { filter: brightness(0.65) saturate(1.2); }
-[data-theme="dark"] .logo-tint {
-  filter: brightness(1.6) saturate(1.2)
-    drop-shadow(0 0 8px hsla(140, 42%, 35%, 0.8))
-    drop-shadow(0 0 20px hsla(140, 42%, 28%, 0.4));
-}
 
 /* ════════════════════════════════════════════════════════
    APP SHELL
@@ -179,32 +159,7 @@ body {
   letter-spacing: 0.15em;
   text-transform: uppercase;
   color: hsla(140,30%,90%,0.35);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
 }
-
-.theme-toggle {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  border: 1px solid hsla(0,0%,100%,0.12);
-  background: hsla(0,0%,100%,0.05);
-  color: hsla(140,30%,90%,0.7);
-  cursor: pointer;
-  transition: background 0.2s var(--ease-default, ease), color 0.2s var(--ease-default, ease);
-  flex-shrink: 0;
-}
-.theme-toggle:hover { background: hsla(0,0%,100%,0.12); color: #fff; }
-.theme-toggle svg { width: 14px; height: 14px; }
-.theme-toggle .icon-moon { display: block; }
-.theme-toggle .icon-sun { display: none; }
-[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
-[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
 
 /* Mobile nav toggle */
 .nav-toggle {
